@@ -1,0 +1,38 @@
+#include <winver.h>
+#include "setup_res.h"
+
+1 24 "setup.manifest"
+
+IDR_DLL      RCDATA "..\\build\\dinput8.dll"
+IDR_NVDA     RCDATA "..\\nvda\\nvdaControllerClient.dll"
+IDR_NVDA_LIC RCDATA "..\\nvda\\license.txt"
+IDR_GUIDE    RCDATA "RE6 Access guide.html"
+IDR_INI      RCDATA "re6access-default.ini"
+
+110 RCDATA "..\\sounds\\Ammo Pick Up.wav"
+111 RCDATA "..\\sounds\\Item Nearby 2.wav"
+112 RCDATA "..\\sounds\\Item Nearby.wav"
+113 RCDATA "..\\sounds\\Pick Up.wav"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 0,51,0,0
+ PRODUCTVERSION 0,51,0,0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "RE6 Access Setup"
+      VALUE "ProductName", "RE6 Access"
+      VALUE "FileVersion", "0.51"
+      VALUE "ProductVersion", "0.51"
+      VALUE "OriginalFilename", "RE6 Access Setup.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

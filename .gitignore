@@ -1,0 +1,60 @@
+# --- Kept off GitHub: build output (shipped in Releases instead) ---
+build/
+dist/
+release/
+bin/
+obj/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.iobj
+*.ipdb
+*.lib
+*.tlog
+*.cache
+x64/
+Debug/
+Release/
+
+# --- Python / tool caches ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# --- Logs and test output ---
+*.log
+logs/
+Logs/
+test-logs/
+cmd.txt
+
+# --- Game files and decompiled game code (belong to the game's makers) ---
+analysis/
+research/
+decomp/
+extracted/
+backup/
+backups/
+backup-*/
+backup-game-files/
+game-backup/
+archive/
+snapshots/
+old_ocr/
+installed/
+installed-files.json
+install-log.json
+*.socpak
+*.SC2Map
+*.npy
+*.npz
+*.gfx
+
+# --- Archives and big downloads ---
+*.zip
+*.7z
+*.rar
+vendor/
+

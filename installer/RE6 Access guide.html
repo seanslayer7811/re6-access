@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RE6 Access guide</title>
+<style>
+  :root { --bg: #ffffff; --fg: #111111; --muted: #444444; --link: #0645ad; --line: #cccccc; --code: #f2f2f2; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #121212; --fg: #f0f0f0; --muted: #c8c8c8; --link: #8ab4ff; --line: #444444; --code: #222222; } }
+  body { background: var(--bg); color: var(--fg); font: 1.125rem/1.6 system-ui, "Segoe UI", sans-serif; max-width: 46rem; margin: 0 auto; padding: 1rem; }
+  a { color: var(--link); }
+  a:focus, summary:focus { outline: 3px solid var(--link); outline-offset: 2px; }
+  h1 { font-size: 2rem; margin-top: 0.5rem; }
+  h2 { font-size: 1.5rem; margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+  h3 { font-size: 1.2rem; margin-top: 1.5rem; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; vertical-align: top; padding: 0.5rem; border: 1px solid var(--line); }
+  code, kbd { background: var(--code); padding: 0 0.25rem; border-radius: 3px; font-size: 1rem; }
+  .note { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>RE6 Access guide</h1>
+<p>RE6 Access speaks Resident Evil 6 through NVDA or the Windows voice: the menus, the text on screen, and the quick time events and prompts as they come up. It also plays a sound while an item lies near you, and a sound when you pick one up. It changes nothing else about the game. Version 0.51.</p>
+
+<nav aria-label="Contents">
+<h2 id="contents">Contents</h2>
+<ol>
+  <li><a href="#need">What you need</a></li>
+  <li><a href="#install">Install</a></li>
+  <li><a href="#first">The first time you play</a></li>
+  <li><a href="#speech">What is spoken</a></li>
+  <li><a href="#sounds">What the sounds mean</a></li>
+  <li><a href="#settings">The settings file</a></li>
+  <li><a href="#remove">Update or remove</a></li>
+  <li><a href="#help">If something goes wrong</a></li>
+</ol>
+</nav>
+
+<h2 id="need">What you need</h2>
+<ul>
+  <li>Resident Evil 6 for PC, from Steam.</li>
+  <li>Windows 10 or Windows 11.</li>
+  <li>A screen reader is best: NVDA is supported. Without NVDA, the mod speaks with the Windows voice.</li>
+  <li>A controller or the keyboard. Xbox, PlayStation and Nintendo controllers all work, and the mod names the buttons for the one you use.</li>
+</ul>
+
+<h2 id="install">Install</h2>
+<ol>
+  <li>Quit Resident Evil 6 if it's running.</li>
+  <li>Open <strong>RE6 Access Setup.exe</strong>. If Windows asks whether to run it, choose <strong>Run</strong>. If SmartScreen says "Windows protected your PC", choose <strong>More info</strong>, then <strong>Run anyway</strong>. This happens because the program is new and not signed.</li>
+  <li>Setup opens with a welcome screen. Press <kbd>Enter</kbd> on <strong>Install RE6 Access</strong>. Move between choices with the arrow keys or <kbd>Tab</kbd>.</li>
+  <li>Setup finds the game in your Steam folders and reads out where it is. Press <kbd>Enter</kbd> on <strong>Yes, use this folder</strong>.
+    <ul>
+      <li>If it can't find the game, choose <strong>Choose the folder</strong> and pick the folder that has <code>BH6.exe</code> in it. In Steam, you can open that folder from the game's <strong>Properties</strong>: <strong>Installed Files</strong>, then <strong>Browse</strong>.</li>
+      <li>If Windows needs administrator permission for that folder, Setup tells you. Choose <strong>Continue as administrator</strong>, then <strong>Yes</strong> in the Windows prompt.</li>
+    </ul>
+  </li>
+  <li>Setup says <strong>RE6 Access is installed</strong>. That's all. Choose <strong>Open the guide</strong> to come back here, or <strong>Close</strong>.</li>
+</ol>
+<p class="note">Setup adds files to the game folder only: <code>dinput8.dll</code>, the NVDA library, the guide, the sounds folder <code>re6access-sounds</code> and the settings file <code>re6access.ini</code>. The game's own files and your saves aren't changed. If another mod already had a <code>dinput8.dll</code> there, it's kept and put back when you remove RE6 Access.</p>
+
+<h2 id="first">The first time you play</h2>
+<ol>
+  <li>Start NVDA, if you use it.</li>
+  <li>Start Resident Evil 6 from Steam as usual.</li>
+  <li>When the game loads, you hear <strong>"R E 6 Access loaded"</strong>. If you don't hear it, see <a href="#help">If something goes wrong</a>.</li>
+  <li>Menus are read as you move through them. On the character select screen you hear each character's name, for example "Leon, 1 of 2" and "Helena, 2 of 2". On the options screens you hear the setting's description, where it is ("Item 3 of 6") and its choice ("choice 2 of 5"). Left and right say the new choice.</li>
+  <li>Some menus are drawn as pictures. On those, the mod learns where the cursor is after you've pressed up or down a few times, then reads each entry. It remembers this, so it only happens once per menu.</li>
+  <li>In play, prompts are read as they appear, and items near you make a sound. That's all the mod does: it never moves you, aims for you or changes a game setting.</li>
+</ol>
+
+<h2 id="speech">What is spoken</h2>
+<ul>
+  <li><strong>Menus and screen text.</strong> Every text the game draws, as it appears: menu entries, descriptions, notices, the objective when the game shows it. Button legends such as "Select OK Back" and bare numbers (timers, counters) are skipped. A text that blinks is read once, not every time it blinks.</li>
+  <li><strong>Quick time events.</strong> When the game asks you to press something, the mod says it the way the game's own icon shows it: "Press A", "Mash A", "Press LB and RB together" or "Rotate left stick". For the spinning ring, you hear "Press X at each tone", and a tone plays each time to press.</li>
+  <li><strong>Prompts.</strong> A thing you can use is named when the game offers it: "Door, Press A", "Ladder, Press A", "Item, Press X". A prompt that needs your partner too, such as a door or statue you move together, starts with "Partner action". Near the edge of a balcony or a low wall the game's own "Press A" is said as "Ledge, Press A to climb up or drop down".</li>
+  <li><strong>Subtitles</strong> aren't read unless you turn them on in the settings file.</li>
+</ul>
+<p>The controller buttons are named for the controller you have plugged in: A, B, X, Y and LB for an Xbox pad, Cross, Circle, Square, Triangle and L1 for a PlayStation pad, and the Nintendo labels for a Nintendo pad.</p>
+
+<h2 id="sounds">What the sounds mean</h2>
+<p>Sounds come from the side the item is on. When it's behind you, the sound plays a little lower.</p>
+<table>
+  <thead><tr><th scope="col">Sound</th><th scope="col">When you hear it</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Item nearby</th><td>An item (ammo, a herb, a grenade, skill points) is lying within 30 meters, in the direction of the sound. The closer it is, the more often it plays. Under 5 meters you hear a shorter sound every second.</td></tr>
+    <tr><th scope="row">Pick up</th><td>You picked up an item. Ammo has its own sound.</td></tr>
+  </tbody>
+</table>
+<p class="note">Guns lying around don't make the sound. The mod learns item names as you pick things up, which is how it tells ammo from other items; until it knows a name, a pickup gets the plain pick-up sound.</p>
+
+<h2 id="settings">The settings file</h2>
+<p>Settings are in <code>re6access.ini</code> in the game folder. Open it with Notepad. Each setting is on its own line, and 1 means on, 0 means off. Lines starting with a semicolon are notes. Setup never overwrites this file. Changes take effect the next time the game starts.</p>
+<ul>
+  <li><code>Enabled=0</code> turns the whole mod off without removing it.</li>
+  <li><code>ItemBeep=0</code> stops the item nearby sound.</li>
+  <li><code>ButtonNames=playstation</code> names PlayStation buttons even if the controller isn't detected. Also <code>xbox</code>, <code>nintendo</code>, or <code>auto</code>.</li>
+  <li>Under <code>[Sounds]</code>: <code>Volume=100</code> sets the volume of all the mod's sounds, in percent, up to 200. Each sound has its own line too, for example <code>PickUp=60</code> to make Pick up quieter. Remove the semicolon at the start of that line to use it. <code>Enabled=0</code> uses plain tones instead of the sound files.</li>
+  <li>Under <code>[Speech]</code>: <code>Speed=50</code> is the speech speed, from 10 to 100, where 50 is your screen reader's own speed. <code>Subtitles=1</code> reads the game's subtitles too.</li>
+</ul>
+<p class="note">The mod also writes to this file as you play: the menus it learned and the item names. That's normal. Speech speed in NVDA needs NVDA 2024.1 or newer.</p>
+
+<h2 id="remove">Update or remove</h2>
+<ul>
+  <li><strong>Update:</strong> run the new <strong>RE6 Access Setup.exe</strong> and choose <strong>Update RE6 Access</strong>. Your settings stay.</li>
+  <li><strong>Remove:</strong> run Setup again and choose <strong>Remove RE6 Access</strong>. You can also open Windows <strong>Settings</strong>, <strong>Apps</strong>, <strong>Installed apps</strong>, find <strong>RE6 Access</strong>, and choose <strong>Uninstall</strong>. You're asked whether to keep your settings.</li>
+</ul>
+
+<h2 id="help">If something goes wrong</h2>
+<h3>No "R E 6 Access loaded" when the game starts</h3>
+<ul>
+  <li>Check that <code>dinput8.dll</code> is in the game folder, next to <code>BH6.exe</code>. If it isn't, run Setup again.</li>
+  <li>An antivirus can remove or block <code>dinput8.dll</code>. Allow it in your antivirus, then run Setup again.</li>
+  <li>The mod only works with the current Steam version of the game. On another version, it says "unsupported game version, speech off".</li>
+</ul>
+<h3>Speech but no NVDA</h3>
+<p>Start NVDA before the game. If NVDA isn't running, the mod uses the Windows voice.</p>
+<h3>No item sounds</h3>
+<p>The sounds only play in gameplay, while the game's HUD is up, and only while an item is within 30 meters. Check that the <code>re6access-sounds</code> folder is in the game folder with its four files; without them you hear short beeps instead.</p>
+<h3>Reporting a problem</h3>
+<ol>
+  <li>Quit the game.</li>
+  <li>Press <kbd>Windows</kbd> + <kbd>R</kbd>, type <code>%LOCALAPPDATA%\RE6 Access</code> and press <kbd>Enter</kbd>.</li>
+  <li>Send <code>re6access.log</code> with a description of what happened. If the game crashed, send <code>re6access-previous.log</code> too: it's the session before the restart.</li>
+</ol>
+<p class="note">The mod sends nothing over the internet. The log stays on your computer until you send it.</p>
+</main>
+</body>
+</html>

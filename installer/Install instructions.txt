@@ -1,0 +1,29 @@
+RE6 Access 0.51, install instructions
+
+RE6 Access speaks Resident Evil 6 through NVDA or the Windows voice: the menus, the text on screen, and the quick time events and prompts as they come up. It also plays a sound while an item lies near you, and a sound when you pick one up. It changes nothing else about the game: no auto walk, no aim help, no guidance, no game settings touched.
+
+What you need
+- Resident Evil 6 for PC, from Steam.
+- Windows 10 or 11.
+- NVDA is best. Without it, the Windows voice speaks.
+- A controller or the keyboard. Xbox, PlayStation and Nintendo controllers all work, and the mod names the buttons for the one you use.
+
+Install
+1. Quit Resident Evil 6 if it's running.
+2. Open "RE6 Access Setup.exe".
+   If SmartScreen says "Windows protected your PC", choose "More info", then "Run anyway". This happens because the program is new and not signed.
+3. On the welcome screen, press Enter on "Install RE6 Access". Move between choices with the arrow keys or Tab. Escape closes Setup.
+4. Setup finds the game and reads out its folder. Press Enter on "Yes, use this folder".
+   If it can't find the game, choose the folder that has BH6.exe in it.
+   If Windows asks for administrator permission, choose "Continue as administrator", then "Yes".
+5. Setup says "RE6 Access is installed". Choose "Open the guide" to read about the sounds and settings, or "Close".
+
+Play
+1. Start NVDA, if you use it.
+2. Start Resident Evil 6 from Steam. You hear "R E 6 Access loaded".
+3. Play as usual. Menus are read as you move through them, prompts are read as they appear ("Press A", "Mash A", "Door, Press A"), and items nearby make a sound from their side.
+
+The full guide, with the sounds, the settings and help, is "RE6 Access guide.html". It's next to this file, and Setup also puts a copy in the game folder.
+
+Remove
+Run Setup again and choose "Remove RE6 Access". You can also use Windows Settings, Apps, Installed apps, RE6 Access, Uninstall. The game and your saves aren't touched.
